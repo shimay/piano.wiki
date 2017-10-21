@@ -15,3 +15,6 @@ https://creativecommons.org/licenses/by/3.0/
 > for any purpose, even commercially.
 >  This license is acceptable for Free Cultural Works.
 > The licensor cannot revoke these freedoms as long as you follow the license terms.
+
+* You can edit these files, make new branch and Pull request.
+
